@@ -24,7 +24,7 @@ jobs:
           node-version: 24
           cache: npm
           cache-dependency-path: app/package-lock.json
-      - name: Retain an export path for existing browser data
+      - name: Retain access to existing browser data
         working-directory: app
         run: |
           npm ci
@@ -50,7 +50,7 @@ jobs:
           <script>location.replace('https://zoot-dispatcher.github.io' + location.pathname + location.search + location.hash)</script>
           </head>
           <body><p>ZOOT Squad Dispatcher has moved to <a href="https://zoot-dispatcher.github.io/">zoot-dispatcher.github.io</a>.</p>
-          <p>To recover saved browser squads, open the <a href="/legacy/">legacy app</a>, export a backup in Options, then import it at the new home.</p></body>
+          <p>Saved data from this browser remains available in the <a href="/legacy/">legacy app</a>. A redirect cannot transfer browser storage to the new domain.</p></body>
           </html>
           HTML
           cp site/index.html site/404.html
